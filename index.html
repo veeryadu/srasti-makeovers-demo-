@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Srasti Makeovers | Salon & Academy</title>
+<meta name="description" content="Srasti Makeovers Salon & Academy, Etah. Professional makeup, bridal makeup, beauty services and academy.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--gold:#d8b46a;--black:#080706;--cream:#f5ead6}
+html{scroll-behavior:smooth}
+body{background:var(--black);color:white;font-family:Georgia,serif}
+header{position:sticky;top:0;z-index:10;background:#080706ed;border-bottom:1px solid #b9954b66;padding:17px 7%;display:flex;justify-content:space-between;align-items:center}
+.logo{color:var(--gold);font-size:21px;letter-spacing:2px}
+nav a{color:white;text-decoration:none;margin-left:18px;font-size:13px}
+.hero{min-height:90vh;display:flex;align-items:center;padding:70px 8%;background:linear-gradient(90deg,#080706 5%,#080706aa 60%,#08070644),url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1400') center/cover}
+.hero-content{max-width:650px}
+.tag{color:var(--gold);letter-spacing:5px;font-size:12px}
+h1{font-size:clamp(43px,7vw,78px);line-height:1.12;margin:25px 0}
+h1 span{color:var(--gold);font-style:italic}
+p{color:#c9c0b4;line-height:1.8}
+.btn{display:inline-block;margin:25px 12px 0 0;padding:15px 27px;background:var(--gold);color:#130e07;text-decoration:none;font-size:13px;font-weight:bold;border-radius:3px}
+.btn.outline{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+section{padding:85px 8%}
+.heading{text-align:center;margin-bottom:45px}
+.heading small{color:var(--gold);letter-spacing:4px}
+.heading h2{font-size:39px;margin:15px 0}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.about img{width:100%;height:440px;object-fit:cover;border:1px solid var(--gold);border-radius:4px;box-shadow:15px 15px 0 #8e6a3444;transform:perspective(900px) rotateY(-5deg)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#17130f;border:1px solid #aa874c55;overflow:hidden;transition:.4s}
+.card:hover{transform:translateY(-12px) rotateX(3deg);border-color:var(--gold)}
+.card img{width:100%;height:250px;object-fit:cover;transition:.7s}
+.card:hover img{transform:scale(1.08)}
+.card h3{color:var(--gold);padding:20px 18px 5px}
+.card p{padding:0 18px 22px;font-size:14px}
+.gallery{display:flex;gap:18px;overflow-x:auto;padding:15px 0;scroll-snap-type:x mandatory}
+.gallery img{width:280px;height:350px;object-fit:cover;flex-shrink:0;border-radius:5px;scroll-snap-align:center;transition:.5s}
+.gallery img:hover{transform:scale(1.04)}
+.academy{background:linear-gradient(120deg,#241a10,#090807);text-align:center;border-block:1px solid #9b783b}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+.contact-box{background:#17130f;padding:30px;border:1px solid #a8874b55}
+.contact-box h3{color:var(--gold);margin-bottom:15px}
+iframe{width:100%;height:320px;border:0}
+footer{text-align:center;padding:35px;color:#a99b86;border-top:1px solid #9b783b55}
+.reveal{animation:appear 1s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:750px){
+header{padding:15px 4%}nav a{margin-left:8px;font-size:11px}
+.about,.contact{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr 1fr}
+.hero{min-height:75vh;padding:55px 6%}
+section{padding:65px 6%}
+}
+@media(max-width:430px){.cards{grid-template-columns:1fr}nav a{font-size:10px;margin-left:5px}.logo{font-size:16px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">✦ SRASTI MAKEOVERS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content reveal">
+<div class="tag">BEAUTY • ELEGANCE • PERFECTION</div>
+<h1>Reveal Your <span>True Beauty</span></h1>
+<p>Where beauty meets elegance. Experience professional makeup, luxurious salon services and expert beauty training at Srasti Makeovers Salon & Academy.</p>
+<a class="btn" href="https://wa.me/918077849174?text=Hello%20Srasti%20Makeovers%2C%20I%20want%20to%20book%20an%20appointment.">BOOK APPOINTMENT</a>
+<a class="btn outline" href="#services">EXPLORE SERVICES</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=900" alt="Beauty salon">
+<div>
+<div class="tag">WELCOME TO SRASTI</div>
+<h2 style="font-size:38px;margin:20px 0;color:var(--gold)">Beauty Is An Art</h2>
+<p>Srasti Makeovers Salon & Academy is your destination for beauty, style and professional makeup experiences.</p>
+<p style="margin-top:15px">Enhance your natural beauty and discover your own style with our salon and academy services.</p>
+<a class="btn" href="tel:08077849174">CALL NOW</a>
+</div>
+</div>
+</section>
+
+<section id="services">
+<div class="heading">
+<small>OUR EXPERTISE</small>
+<h2>Our Services</h2>
+<p>Discover your perfect look with us.</p>
+</div>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700" alt="Makeup">
+<h3>Professional Makeup</h3><p>Beautiful makeup for every special occasion.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700" alt="Hair styling">
+<h3>Hair Styling</h3><p>Modern hairstyles and hair beauty services.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700" alt="Beauty">
+<h3>Beauty Services</h3><p>Feel confident with our beauty services.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=700" alt="Bridal">
+<h3>Bridal Makeup</h3><p>Look stunning on your most special day.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=700" alt="Makeup training">
+<h3>Makeup Academy</h3><p>Learn beauty and makeup techniques.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=700" alt="Salon">
+<h3>Salon Experience</h3><p>Enjoy a relaxing beauty experience.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="heading"><small>OUR WORK</small><h2>Beauty Gallery</h2></div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600" alt="Beauty look">
+<img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600" alt="Makeup look">
+<img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=600" alt="Portrait">
+<img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="Fashion look">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Style">
+</div>
+</section>
+
+<section class="academy">
+<div class="tag">LEARN • CREATE • SHINE</div>
+<h2 style="font-size:40px;color:var(--gold);margin:20px">Srasti Beauty Academy</h2>
+<p>Turn your passion for beauty into professional skills.</p>
+<a class="btn" href="https://wa.me/918077849174?text=Hello%2C%20I%20want%20to%20know%20about%20academy%20courses.">ENQUIRE ABOUT COURSES</a>
+</section>
+
+<section id="contact">
+<div class="heading"><small>GET IN TOUCH</small><h2>Visit Our Salon</h2></div>
+<div class="contact">
+<div class="contact-box">
+<h3>Srasti Makeovers Salon & Academy</h3>
+<p>📍 Gate No. 1, Indrapuri, Railway Road, Opposite Reliance Office, Etah, Uttar Pradesh 207001</p>
+<p style="margin-top:20px">☎ 080778 49174</p>
+<a class="btn" href="tel:08077849174">CALL US</a>
+<a class="btn outline" href="https://wa.me/918077849174">WHATSAPP</a>
+</div>
+<div>
+<iframe src="https://maps.google.com/maps?q=Indrapuri%20Gate%20No%201%2C%20Railway%20Road%2C%20Etah%20Uttar%20Pradesh%20207001&t=&z=15&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<footer>
+<div style="color:var(--gold);font-size:20px;margin-bottom:12px">✦ SRASTI MAKEOVERS</div>
+<p>Beauty • Elegance • Confidence</p>
+<p>© 2026 Srasti Makeovers Salon & Academy</p>
+</footer>
+
+<a href="https://wa.me/918077849174?text=Hello%20Srasti%20Makeovers" style="position:fixed;right:20px;bottom:20px;background:#20c76a;color:white;padding:15px 20px;border-radius:40px;text-decoration:none;z-index:20;font-family:Arial;font-weight:bold">WhatsApp</a>
+</body>
+</html>
